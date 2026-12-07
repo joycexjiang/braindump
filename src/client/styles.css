@@ -67,6 +67,8 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
+  /* A sideways trackpad pan on the canvas shouldn't turn into the browser's back/forward swipe. */
+  overscroll-behavior-x: none;
 }
 
 button,
